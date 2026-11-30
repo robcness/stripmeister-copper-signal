@@ -105,10 +105,11 @@ const YAHOO_CHART_URL =
 const BOC_FX_URL =
   'https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1';
 
-// Polite UA — many CDNs block default Node UA strings.
+// Polite UA — many CDNs block default Node UA strings. It names this demo's own repository, so a data
+// provider can see who is asking. This prototype is not run by StripMeister.
 const FETCH_HEADERS = {
   'User-Agent':
-    'copper-signal-bot/1.0 (+https://www.stripmeister.com; internal data refresh)',
+    'copper-signal-demo/1.0 (+https://github.com/robcness/stripmeister-copper-signal; public demonstration prototype)',
   Accept: 'application/json,text/plain,*/*',
 };
 

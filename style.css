@@ -1428,6 +1428,16 @@ p { color: var(--color-text-muted); }
   font-style: italic;
 }
 
+/* Always-visible note under the widget: the name and logo are used with permission, and the page is an
+   independent proof of concept. Sits outside the collapsed method panel so every visitor sees it. */
+.demo-note {
+  margin: var(--space-4) 0 0;
+  padding: 0 var(--space-4);
+  text-align: center;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+}
+
 /* === Methodology accordion: matrix table, calc block, source list === */
 .method-heading {
   margin: var(--space-5) 0 var(--space-2);
