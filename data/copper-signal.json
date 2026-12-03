@@ -1,58 +1,58 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-01T04:02:09.880Z",
-  "last_updated": "2026-12-01",
-  "last_checked": "2026-12-01T04:02:09.880Z",
+  "generated_at": "2026-12-03T15:59:25.554Z",
+  "last_updated": "2026-12-03",
+  "last_checked": "2026-12-03T15:59:25.554Z",
   "copper": {
-    "reference_price_usd_per_lb": 5.5865,
-    "as_of_date": "2026-12-01",
-    "delta_30d_pct": -13.5,
-    "delta_12mo_pct": 7.04,
-    "delta_5yr_pct": 31.52,
+    "reference_price_usd_per_lb": 5.66,
+    "as_of_date": "2026-12-03",
+    "delta_30d_pct": -11.26,
+    "delta_12mo_pct": 6.63,
+    "delta_5yr_pct": 32.66,
     "history": {
       "close_2021_04_30": 4.468,
       "close_2025_04_30": 4.609,
       "close_2026_04_30": 5.976,
       "latest": {
-        "date": "2026-12-01",
-        "close": 5.5865
+        "date": "2026-12-03",
+        "close": 5.66
       },
       "d30": {
-        "date": "2026-11-01",
-        "close": 6.4585
+        "date": "2026-11-03",
+        "close": 6.3785
       },
       "y1": {
-        "date": "2025-12-01",
-        "close": 5.219
+        "date": "2025-12-03",
+        "close": 5.308
       },
       "y5": {
-        "date": "2021-12-01",
-        "close": 4.2475
+        "date": "2021-12-03",
+        "close": 4.2665
       },
       "d1": {
-        "date": "2026-11-30",
-        "close": 5.462
+        "date": "2026-12-02",
+        "close": 5.589
       },
       "d5": {
-        "date": "2026-11-23",
-        "close": 5.627
+        "date": "2026-11-25",
+        "close": 5.3325
       }
     },
     "deltas_status": {
       "1d": "positive",
-      "5d": "negative",
+      "5d": "positive",
       "30d": "negative",
       "12mo": "positive",
       "5yr": "positive"
     },
-    "delta_1d_pct": 2.28,
-    "delta_5d_pct": -0.72,
+    "delta_1d_pct": 1.27,
+    "delta_5d_pct": 6.14,
     "since_last_refresh": {
-      "previous_price_usd_per_lb": 5.6005,
-      "previous_generated_at": "2026-11-27T21:36:12.827Z",
-      "delta_usd_per_lb": -0.014,
-      "delta_pct": -0.25,
-      "status": "negative"
+      "previous_price_usd_per_lb": 5.5865,
+      "previous_generated_at": "2026-12-01T04:02:09.880Z",
+      "delta_usd_per_lb": 0.0735,
+      "delta_pct": 1.32,
+      "status": "positive"
     }
   },
   "scrap": {
@@ -64,11 +64,11 @@
     "spread_unit_lbs": 50
   },
   "signal": {
-    "score": 82,
+    "score": 86,
     "score_max": 100,
-    "label": "Good time to buy",
-    "headline": "Recovery window open",
-    "summary": "Copper is supportive of the recovery math at current reference rates. If you have wire on hand, run the recovery math now. Reference signal — not financial advice.",
+    "label": "Strong buying window",
+    "headline": "Strong recovery window",
+    "summary": "Copper is firm and trending up across multiple horizons. If you have wire on hand, run the recovery math now. Reference signal — not financial advice.",
     "weights": {
       "price_momentum": 0.35,
       "five_year_context": 0.25,
@@ -76,9 +76,9 @@
       "short_term_risk": 0.2
     },
     "score_min_published": 60,
-    "previous_score": 80,
-    "score_delta": 2,
-    "band": "good",
+    "previous_score": 82,
+    "score_delta": 4,
+    "band": "strong",
     "bands": {
       "verify": {
         "min": 0,
@@ -108,22 +108,22 @@
     },
     "components": {
       "base": 80,
-      "daily": 4,
-      "five_day": 0,
-      "thirty_day": -5,
+      "daily": 3,
+      "five_day": 4,
+      "thirty_day": -4,
       "five_year_context": 2,
       "strip_spread": 1
     },
     "drivers": [
       {
-        "id": "thirty_day",
-        "label": "30-day copper momentum",
-        "delta": -5
+        "id": "five_day",
+        "label": "5-day copper momentum",
+        "delta": 4
       },
       {
-        "id": "daily",
-        "label": "1-day copper move",
-        "delta": 4
+        "id": "thirty_day",
+        "label": "30-day copper momentum",
+        "delta": -4
       }
     ],
     "weights_note": "Score = 80 base + daily (±4) + 5-day (±5) + 30-day (±5) + 5-year context (-2 to +3) + strip spread (±2). Conservative caps. Reference signal, not financial advice."
@@ -203,8 +203,8 @@
   "fx": {
     "base_currency": "USD",
     "quote_currency": "CAD",
-    "usd_to_cad": 1.4275,
-    "as_of_date": "2026-11-30",
+    "usd_to_cad": 1.4235,
+    "as_of_date": "2026-12-02",
     "source": {
       "label": "Bank of Canada Valet — FXUSDCAD",
       "url": "https://www.bankofcanada.ca/valet/observations/FXUSDCAD/json?recent=1",
